@@ -7,12 +7,11 @@ The study evaluates the technical architecture, internal/external system integra
 
 ---
 
-## 👥 Contributors & Course Context
-*   **Lama Aldraim** - Systems & Data Architecture Analyst
-*   **Hneen Alassaf**, **Jana Babakr**, **Ahad AlHosan**[cite: 2]
-*   *Course:* Information Systems Management Competencies (IS 1200)[cite: 2]
+## 👥 Project Leadership & Course Context
+*   **Lama Aldraim** - Project Leader & Systems Architecture Analyst
+*   *Course:* Information Systems Management Competencies (IS 1200)
 *   *Academic Evaluation:* **Grade: 20/20 (Full Marks)**[cite: 2]
-
+*   *Project Type:* Academic Team Project (Led by Lama Aldraim)
 ---
 
 ## ⚙️ Core Engineering & Data Concepts Analyzed
