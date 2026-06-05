@@ -1,5 +1,7 @@
 # Enterprise Systems Architecture & Data Integration Analysis: Jarir.com
 
+👉 [Click here to read the full research PDF](./ECommerce-Systems-Architecture-Analysis.pdf)
+
 ## 📌 Project Overview
 As a **Data Engineer**, understanding how enterprise-scale platforms manage massive volumes of transactions, inventory, and user data is crucial. This research project provides a deep-dive **Management Information Systems (MIS)** analysis of **Jarir.com** (Jarir Bookstore)—one of the leading e-commerce megastores in the Gulf region. 
 
