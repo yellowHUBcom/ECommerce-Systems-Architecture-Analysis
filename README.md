@@ -38,7 +38,7 @@ The study evaluates the technical architecture, internal/external system integra
 *   `README.md` - Technical summary of the systems analysis.
 *   `Jarir_ECommerce_Systems_Analysis.pdf` - The full, comprehensive research document[cite: 2].
 
-👉 [Click here to read the full research PDF](./Jarir_ECommerce_Systems_Analysis.pdf)
+👉 [Click here to read the full research PDF](./ECommerce-Systems-Architecture-Analysis.pdf)
 
 ---
 
